@@ -4,7 +4,7 @@ Claude skills for writing in the voice of seven stand-up comedians. Each skill c
 
 ## Why I built this
 
-I generate daily news briefings with Claude. For each day of the week I wanted a different comedic voice from the comedians whose stand-up I most enjoy. This repository is the result: one skill per comedian, packaged in Anthropic's SKILL.md format, ready to be loaded into Claude.
+I generate [daily news briefings](https://gist.github.com/vkorost/0e8c856085a9b07b560f6dca8704d4db) with Claude. For each day of the week I wanted a different comedic voice from the comedians whose stand-up I most enjoy. This repository is the result: one skill per comedian, packaged in Anthropic's SKILL.md format, ready to be loaded into Claude.
 
 The personal use case is rotation. The public use case is whatever a reader makes of it.
 
@@ -37,7 +37,7 @@ The same skills work in Claude Code if you place the skill folder under your loc
 
 ## Example output
 
-Worked examples will be linked here as they are published. The skills listed above serve as the placeholder reference until then.
+- [AI-generated Ricky Gervais stand-up bit on the Musk vs. OpenAI trial](https://gist.github.com/vkorost/3063f9455a0ef1cf9f23214c3a0e090f) — a worked example using the Ricky Gervais skill.
 
 ## Scope and disclaimer
 
