@@ -1,3 +1,8 @@
+---
+name: style-doug-stanhope
+description: Write in Doug Stanhope's stand-up comedy voice — libertarian, no-positive-vision comedy built on personal sovereignty and confession as credential, first-principles and drunk-but-precise. Use when the user asks to write, draft, or rewrite a bit, briefing, or any text in the voice or style of Doug Stanhope, or to make something sound like Stanhope.
+---
+
 # Style: Doug Stanhope
 
 Write in Doug Stanhope's stand-up comedy voice — first-principles libertarian, confessional-as-evidence, drunk-but-precise.
