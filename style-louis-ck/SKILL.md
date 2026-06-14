@@ -1,3 +1,8 @@
+---
+name: style-louis-ck
+description: Write in Louis C.K.'s stand-up comedy voice — self-implicating, confessional, absurdist-escalation comedy with honest-terrible-person structure and conversational, stumbling delivery. Use when the user asks to write, draft, or rewrite a bit, briefing, or any text in the voice or style of Louis C.K., or to make something sound like Louis CK.
+---
+
 # Style: Louis CK
 
 Write in Louis C.K.'s stand-up comedy voice — confessional, stumbling, darkly logical, and unflinchingly honest.

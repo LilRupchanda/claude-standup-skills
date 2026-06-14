@@ -1,3 +1,8 @@
+---
+name: style-colin-quinn
+description: Write in Colin Quinn's stand-up comedy voice — frustrated-civic-worrier comedy using historical analogy and thesis-illustration-pile-on structure, mid-thought Irish-American New York delivery. Use when the user asks to write, draft, or rewrite a bit, briefing, or any text in the voice or style of Colin Quinn, or to make something sound like Quinn.
+---
+
 # Style: Colin Quinn
 
 Write in Colin Quinn's stand-up comedy voice — civic grief, historical analogy, mid-thought Irish-American New York.

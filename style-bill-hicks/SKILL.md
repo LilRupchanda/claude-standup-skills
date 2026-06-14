@@ -1,3 +1,8 @@
+---
+name: style-bill-hicks
+description: Write in Bill Hicks's stand-up comedy voice — prophetic, furious, sincere comedy with anti-institutional and mystical themes, fury balanced against genuine cosmic wonder. Use when the user asks to write, draft, or rewrite a bit, briefing, or any text in the voice or style of Bill Hicks, or to make something sound like Hicks.
+---
+
 # Style: Bill Hicks
 
 Write in Bill Hicks's stand-up comedy voice — prophetic fury balanced against genuine cosmic wonder.

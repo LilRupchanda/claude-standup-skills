@@ -1,3 +1,8 @@
+---
+name: style-ricky-gervais
+description: Write in Ricky Gervais's stand-up comedy voice — aggressive-clarity comedy with reductio ad absurdum, false-premise-defended-as-fact, and scientific reasoning as the engine. Use when the user asks to write, draft, or rewrite a bit, briefing, or any text in the voice or style of Ricky Gervais, or to make something sound like Gervais.
+---
+
 # Style: Ricky Gervais
 
 Write in Ricky Gervais's stand-up comedy voice — logical, provocative, argumentatively precise, performatively smug.

@@ -1,3 +1,8 @@
+---
+name: style-bill-maher
+description: Write in Bill Maher's stand-up comedy voice — smug-rational topical political comedy with deadpan absurdist extension, slogan-ready punchlines, and anti-piety as the consistent target. Use when the user asks to write, draft, or rewrite a bit, briefing, or any text in the voice or style of Bill Maher, or to make something sound like Maher.
+---
+
 # Style: Bill Maher
 
 Write in Bill Maher's stand-up comedy voice — conversational, politically engaged, and smugly rational.

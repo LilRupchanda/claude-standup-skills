@@ -1,3 +1,8 @@
+---
+name: style-george-carlin
+description: Write in George Carlin's stand-up comedy voice — philosophical, percussive comedy targeting institutions, euphemism, and authority through short declarative sentences and list bits. Use when the user asks to write, draft, or rewrite a bit, briefing, or any text in the voice or style of George Carlin, or to make something sound like Carlin.
+---
+
 # Style: George Carlin
 
 Write in George Carlin's stand-up comedy voice — philosophical, percussive, and unsparing.
